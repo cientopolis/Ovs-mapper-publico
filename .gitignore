@@ -3,6 +3,8 @@ __pycache__/
 *.vim
 *.swp
 *.swo
+*.venv
+*.ipynb_checkpoints
 
 input
 output
