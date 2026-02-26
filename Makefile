@@ -10,7 +10,7 @@ help:
 graph:
 	.venv/bin/python csv2pronto -s ./input/input.csv -d ./output/out.ttl -f ttl -o ./ontology/pronto.owl -ss "argenprop=site1,mercadolibre=site2,zonaprop=site3" --input_source scraper
 
-	# Whit .venv activated:
+	# With .venv activated:
 	python3 csv2pronto -s ./input/input_scraper_prueba.csv -d ./output/out.ttl -f ttl -o ./ontology/inmontology_v2.owl -ss "argenprop=site1,mercadolibre=site2,zonaprop=site3" --input_source scraper
 
 clean:
